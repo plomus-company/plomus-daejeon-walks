@@ -1,0 +1,45 @@
+{
+  "slug":"daejeon",
+  "name":"대전",
+  "en":"DAEJEON",
+  "tag":"들꽃 사이로 걷다가 갑천에 비친 별빛까지",
+  "places":[
+    {
+      "name":"한밭수목원",
+      "en":"Hanbat Arboretum",
+      "theme":"garden",
+      "model":"flowers",
+      "time":"morning",
+      "item":"들꽃 책갈피",
+      "fact":"한밭수목원 야생화원에서는 몸을 살짝 낮춰 보세요. 작고 고운 우리 들꽃이 눈에 들어와요.",
+      "question":"한밭수목원에서 우리 들꽃을 가까이서 만날 수 있는 곳은 어디일까요?",
+      "answers":["침엽수림","야생화원","열대식물원"],
+      "correct":1
+    },
+    {
+      "name":"국립중앙과학관",
+      "en":"National Science Museum",
+      "theme":"city",
+      "model":"museum",
+      "time":"dusk",
+      "item":"별자리 카드",
+      "fact":"국립중앙과학관 천체관에서는 반구형 돔 화면이 머리 위를 감싸요. 고개를 들면 우주가 펼쳐져요.",
+      "question":"천체관의 돔 화면은 어떤 모양일까요?",
+      "answers":["평평한 직사각형","길쭉한 원통형","공을 반으로 자른 반구형"],
+      "correct":2
+    },
+    {
+      "name":"엑스포다리",
+      "en":"Expo Bridge",
+      "theme":"river",
+      "model":"arch",
+      "time":"night",
+      "item":"아치 배지",
+      "fact":"엑스포다리의 아치 아래로 갑천이 흘러요. 물결을 따라 다리의 불빛이 길게 일렁여요.",
+      "question":"엑스포다리 아래로 흐르는 하천은 무엇일까요?",
+      "answers":["갑천","유등천","대전천"],
+      "correct":0
+    }
+  ],
+  "sources":["https://www.daejeon.go.kr/gar/contentsHtmlView.do?menuSeq=8028","https://www.science.go.kr/mps/cntnts/1055/moveCntnts.do","https://www.daejeon.go.kr/drh/drhGosiView.do?conifmenddt=2025-12-31&conifmstdt=2025-01-01&gosigbn=N&menuSeq=1907&pageIndex=1&sno=51481&title="]
+}
