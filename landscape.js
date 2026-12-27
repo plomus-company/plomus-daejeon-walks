@@ -1,3 +1,100 @@
+// Compressed scenic distances. The playable path and collision coordinates stay local.
+const field6=[{"lat":36.366,"lon":127.388,"name":"한밭수목원","values":[[60,60,60,60,60,60,60,60,60,80,100,67,96,118,124,97,61,77,80,76,60,56,40,40,34,20,22,20,32,40,71,92,131],[78,60,60,60,60,60,60,69,64,93,97,80,94,140,124,81,95,60,40,40,40,40,39,40,39,20,20,24,40,40,53,96,104],[80,58,55,55,40,45,60,60,90,109,83,93,104,135,148,108,124,85,65,80,40,40,29,40,33,20,25,40,40,60,73,85,119],[78,60,40,40,40,60,60,87,107,140,115,100,114,165,181,142,120,93,93,80,52,40,20,20,20,20,40,53,40,60,84,118,133],[60,80,60,40,40,40,60,92,126,140,137,108,149,188,144,102,81,60,60,52,40,40,26,29,20,20,40,60,60,68,81,102,117],[60,60,60,60,60,40,64,80,89,100,117,100,123,111,151,112,61,60,49,40,40,40,40,20,20,28,44,70,60,80,107,131,160],[69,51,60,60,60,47,54,69,115,109,86,80,90,80,96,132,110,90,80,41,57,40,40,20,20,24,49,85,85,80,100,134,170],[80,60,60,60,52,45,48,60,84,77,80,63,62,60,87,157,132,120,92,71,50,40,38,28,20,28,49,110,107,85,93,134,211],[60,60,57,40,40,40,48,60,60,60,75,80,60,60,89,137,129,88,80,60,51,60,40,40,20,33,80,94,83,88,80,129,175],[60,60,48,49,70,40,56,80,60,60,100,107,64,55,80,67,119,100,74,74,74,74,40,20,20,28,46,60,60,66,75,130,175],[80,79,63,80,74,40,40,62,40,43,65,65,50,40,41,40,44,45,70,85,80,84,40,40,20,56,107,90,42,60,70,103,125],[80,100,100,100,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,43,57,40,40,20,20,28,82,72,40,42,60,80,96],[60,97,100,75,58,60,51,40,40,40,40,47,40,35,40,40,40,40,40,40,22,22,33,25,40,39,41,40,40,40,60,60,95],[60,80,85,75,60,40,41,60,59,51,59,47,26,20,20,20,20,20,20,22,39,40,40,40,40,40,40,40,40,40,60,60,61],[60,63,84,75,54,60,40,40,40,40,48,20,20,40,40,40,40,21,20,20,37,24,60,60,53,40,49,40,40,52,60,60,60],[60,43,81,56,40,40,59,40,40,39,20,40,40,40,40,24,23,40,20,20,40,40,40,59,72,60,41,51,40,60,60,60,80],[60,40,80,72,40,40,40,40,29,20,33,40,40,40,40,40,38,40,23,20,57,57,40,41,58,60,60,60,40,60,60,61,79],[60,40,43,40,40,40,40,20,20,33,40,40,40,40,40,40,40,40,40,20,20,73,48,60,60,60,73,60,51,60,60,65,72],[40,40,40,40,40,40,23,22,40,40,40,40,40,40,40,59,40,40,40,58,24,24,44,60,75,69,60,60,60,60,60,60,60],[40,40,40,40,40,40,34,40,40,40,40,40,40,40,40,40,40,46,40,40,40,20,35,40,40,40,40,40,40,40,40,60,60],[40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,36,34,40,40,40,40,50,47,52,60,60,60],[42,40,47,40,40,40,40,40,40,40,52,54,46,40,47,40,40,49,40,40,40,36,20,40,40,40,40,46,55,60,60,74,60],[40,40,40,40,40,47,46,70,60,40,52,60,46,60,50,40,40,60,40,41,40,36,20,40,40,40,40,40,51,60,60,60,60],[39,40,40,40,40,87,103,80,60,46,60,60,51,53,60,70,50,60,51,40,40,36,23,40,40,40,40,40,55,60,60,60,52],[40,40,40,40,40,75,100,96,64,57,60,60,60,57,60,53,41,60,60,53,57,40,40,40,40,40,40,40,40,45,56,51,57],[40,40,40,40,40,74,100,100,70,60,60,80,60,60,60,57,41,60,60,60,58,40,40,40,40,40,40,40,40,40,40,40,55],[40,40,40,40,40,80,108,131,90,75,78,82,80,60,60,40,45,40,40,40,57,40,40,40,40,40,40,40,40,40,40,58,60],[40,40,40,40,41,84,128,138,98,80,80,69,60,60,60,44,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40],[40,40,40,40,46,104,138,151,110,97,80,60,60,60,60,40,40,40,40,40,40,40,40,57,40,40,40,40,40,40,40,40,40],[62,78,55,40,41,87,113,159,129,100,88,79,60,60,41,40,40,40,40,40,40,40,58,40,53,40,40,40,40,40,40,40,40],[62,58,40,40,40,67,88,140,120,89,80,73,60,60,40,40,40,40,40,40,40,40,60,60,53,40,40,40,40,40,40,40,40],[40,40,40,40,40,60,89,120,90,80,80,60,60,60,40,40,40,40,40,40,40,40,45,74,60,60,51,40,51,40,40,40,40],[44,62,40,40,40,73,122,111,100,69,60,60,45,40,40,40,40,40,40,40,40,40,40,45,60,79,60,49,48,51,41,59,40]]},{"lat":36.376,"lon":127.379,"name":"국립중앙과학관","values":[[100,86,76,66,60,60,76,66,80,86,97,107,157,182,81,60,40,40,40,40,40,60,64,60,65,40,34,38,20,20,20,20,20],[86,80,65,60,60,64,84,60,76,80,80,80,105,148,81,48,41,42,80,69,49,63,60,56,40,47,40,35,20,20,20,20,20],[80,80,60,60,60,70,80,60,64,65,67,65,78,87,60,40,61,60,80,95,60,64,47,60,40,47,23,20,20,20,20,20,32],[85,74,60,69,60,60,60,60,60,76,60,60,65,60,60,60,76,99,80,85,90,75,40,42,40,20,20,20,20,20,20,25,38],[72,60,60,62,60,60,60,60,60,60,60,60,78,100,80,80,100,137,104,79,80,100,80,56,60,40,38,25,20,20,20,20,40],[100,60,66,60,60,60,60,60,60,60,60,60,77,100,80,97,122,137,80,79,60,61,60,51,51,40,40,40,20,35,20,40,40],[95,85,118,80,60,42,60,49,60,55,60,80,100,83,80,98,123,140,100,100,60,59,47,50,40,32,21,40,20,20,36,40,40],[100,100,120,100,60,40,40,40,53,60,60,80,120,100,100,100,141,160,156,125,120,93,92,60,40,40,40,27,20,35,40,40,58],[95,66,79,72,61,60,40,40,40,60,95,136,159,121,101,121,162,179,120,100,74,60,68,51,40,31,32,20,20,40,56,43,60],[80,60,66,60,68,60,60,42,40,60,62,95,116,120,118,140,138,160,116,80,60,59,41,40,40,40,20,20,20,40,60,60,62],[64,60,60,60,60,60,60,60,47,60,73,103,103,97,97,117,97,99,136,79,78,63,52,43,40,40,20,20,20,40,76,80,79],[75,60,60,83,60,60,60,52,60,40,60,93,100,80,80,80,60,83,141,139,120,93,60,60,58,40,29,20,20,40,81,103,80],[97,76,67,78,68,60,54,40,40,40,60,60,60,78,66,60,60,63,124,159,114,94,69,51,43,43,40,27,20,64,100,114,100],[93,80,74,72,60,54,60,52,40,40,65,60,60,85,107,60,41,82,109,130,100,73,60,60,60,49,36,20,20,53,71,74,93],[66,72,80,80,80,60,54,88,40,48,69,53,50,79,92,80,40,69,40,59,86,95,105,86,88,49,33,23,26,75,90,60,58],[78,60,64,80,89,90,95,58,40,40,40,40,40,40,40,40,40,40,40,40,40,40,65,60,50,40,30,20,27,78,90,41,40],[69,68,60,60,89,100,94,48,51,43,40,40,40,40,51,40,30,40,40,40,40,40,40,44,45,25,20,31,23,47,49,40,40],[60,74,47,60,80,90,89,60,48,60,57,44,40,40,60,40,27,21,28,28,28,25,20,20,26,36,40,40,40,40,40,40,40],[42,60,47,60,73,80,89,60,40,40,45,41,40,80,40,20,20,20,20,33,34,20,40,40,27,40,48,47,40,40,40,40,40],[40,50,40,60,60,80,63,40,44,60,40,40,40,40,20,35,40,39,40,40,40,20,20,23,40,40,60,60,54,40,60,40,55],[40,40,45,60,40,72,80,40,40,40,40,40,26,20,40,40,40,40,40,33,26,30,20,47,58,40,40,60,60,60,60,40,60],[40,40,40,50,40,62,51,40,40,40,40,21,20,40,40,40,40,40,40,35,40,40,20,21,60,40,57,46,60,60,60,40,60],[40,40,40,41,40,40,40,40,40,40,20,35,40,40,40,40,40,40,40,40,40,40,43,20,50,60,60,60,60,75,63,56,60],[40,40,40,40,40,40,40,40,40,40,35,40,40,40,40,40,40,40,44,40,40,40,52,40,20,40,40,53,60,60,60,41,42],[40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,45,40,40,40,40,30,20,40,40,40,40,40,40,41],[40,40,40,47,41,40,40,40,40,40,40,40,40,40,42,42,40,40,40,40,40,40,40,40,31,20,40,40,40,40,55,59,60],[40,40,40,40,40,40,40,40,40,40,42,57,40,40,60,60,60,40,40,40,60,40,40,40,40,20,40,40,40,40,40,40,59],[40,40,40,40,40,40,40,40,57,90,75,64,40,44,60,55,60,60,44,40,44,53,56,40,40,20,40,40,40,40,40,44,60],[40,40,40,40,40,40,40,40,73,115,100,65,43,60,60,60,60,60,56,55,60,60,43,45,40,25,25,40,40,40,40,40,55],[60,54,40,40,40,40,40,40,67,100,100,69,60,60,66,60,48,60,44,55,60,60,60,60,40,40,40,40,40,40,40,40,40],[55,40,40,40,40,40,40,40,61,98,128,101,61,60,88,80,60,60,40,60,40,40,52,60,40,40,40,40,40,40,40,40,40],[53,60,40,40,40,40,40,40,82,106,142,102,80,81,80,60,60,60,60,40,40,40,40,40,40,40,40,40,40,40,40,40,40],[40,40,40,40,40,40,40,40,73,120,160,124,80,80,60,60,60,60,40,40,54,40,40,40,40,40,40,40,40,40,40,40,40]]},{"lat":36.373,"lon":127.388,"name":"엑스포다리","values":[[60,60,64,75,60,80,80,80,80,104,115,72,40,58,59,80,73,67,60,60,59,40,60,36,20,20,20,20,20,20,53,80,155],[60,60,66,75,60,65,60,60,60,80,62,51,40,71,74,78,81,73,60,40,60,40,25,20,20,20,20,20,20,35,73,128,189],[60,60,60,60,60,62,63,60,60,75,75,75,71,99,118,95,81,80,74,55,40,40,20,20,20,20,20,20,20,40,73,104,160],[60,60,60,60,60,60,60,60,60,80,100,69,94,112,124,100,61,80,84,78,60,56,40,40,31,20,20,20,29,40,75,95,131],[76,60,60,60,60,60,60,68,60,91,100,80,95,139,124,80,96,60,42,42,43,40,40,40,40,20,21,20,40,40,52,97,109],[80,57,59,60,40,41,60,60,89,108,80,92,100,135,143,102,117,79,60,79,40,40,26,39,33,20,20,40,40,59,72,79,114],[78,60,40,40,40,60,60,80,100,140,112,100,114,160,180,143,120,100,99,80,57,40,20,20,20,20,40,50,40,60,80,120,140],[60,80,60,40,40,40,60,99,130,140,140,101,153,194,144,102,81,60,60,59,40,40,21,33,20,20,40,60,60,61,74,95,116],[60,60,60,60,60,40,67,80,82,100,119,100,125,118,158,105,61,60,43,40,40,40,40,20,20,28,41,70,60,80,112,138,160],[63,57,60,60,60,42,58,69,118,109,90,80,96,80,96,126,104,84,80,40,57,40,40,20,20,27,49,82,82,80,100,134,164],[80,60,60,60,57,50,48,60,88,84,80,65,64,60,92,157,126,120,85,65,56,40,36,23,20,28,49,110,97,82,93,134,211],[60,60,59,40,40,40,48,60,60,60,78,80,60,60,83,137,135,94,80,60,45,60,40,40,20,30,80,97,86,88,80,124,175],[60,60,52,54,65,40,52,80,60,60,100,107,62,55,80,74,119,100,67,67,67,67,40,20,20,28,43,60,60,73,78,132,175],[79,78,62,74,74,40,40,65,40,46,71,71,57,40,42,40,51,52,83,91,80,89,40,40,20,56,104,90,45,60,74,108,131],[80,100,100,100,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,49,57,40,40,20,20,28,85,75,40,46,60,80,98],[60,98,100,75,51,60,47,40,40,40,40,47,40,35,40,40,40,40,40,40,29,29,28,23,40,35,44,40,40,40,60,60,95],[60,80,92,75,58,43,48,60,52,47,52,47,31,20,20,20,20,20,20,21,32,40,40,40,40,40,40,40,40,40,57,60,66],[60,68,84,75,54,54,40,43,40,44,54,26,20,34,34,34,40,20,20,26,38,24,54,60,49,40,46,40,40,52,60,60,60],[60,47,80,56,40,42,58,40,40,40,22,38,40,40,40,27,26,40,20,20,35,40,40,60,70,58,40,50,40,60,60,64,80],[60,41,80,75,40,40,40,40,32,20,30,40,40,40,40,40,36,40,20,20,60,56,40,40,60,60,60,60,40,60,60,60,80],[60,40,46,40,40,40,40,23,20,30,40,40,40,40,40,40,37,40,40,20,20,74,44,60,58,60,69,60,50,60,60,66,75],[40,40,40,40,40,40,21,20,40,40,40,40,40,40,40,58,40,40,41,55,20,27,46,60,78,71,62,60,60,60,60,60,60],[40,40,40,40,40,40,32,40,40,40,40,40,40,40,40,40,40,40,40,40,40,20,40,40,40,40,40,40,40,40,40,60,60],[40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,36,39,40,40,40,40,50,41,48,60,60,60],[42,40,42,40,40,40,40,40,40,40,52,59,46,40,42,40,40,42,40,40,40,36,20,40,40,40,40,49,52,60,60,79,60],[40,40,40,40,40,47,42,63,60,40,52,60,46,60,43,40,40,60,40,40,40,36,20,40,40,40,40,40,51,60,60,60,60],[39,40,40,40,40,87,96,80,60,43,60,60,44,48,60,64,44,60,44,40,40,36,21,40,40,40,40,40,58,60,60,60,57],[40,40,40,40,40,81,100,93,67,54,60,60,60,59,60,47,41,60,60,47,57,40,40,40,40,40,40,40,40,49,58,56,59],[40,40,40,40,40,74,100,100,70,60,60,80,60,60,60,57,41,60,60,60,59,40,40,40,40,40,40,40,40,40,40,40,55],[40,40,40,40,40,80,108,131,90,68,75,84,80,60,60,40,52,40,40,41,57,40,40,40,40,40,40,40,40,40,40,57,60],[40,40,40,40,43,91,128,135,94,80,80,74,60,60,60,51,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40],[40,40,40,40,46,97,134,151,110,90,80,60,60,60,60,40,40,40,40,40,40,40,40,50,40,40,40,40,40,40,40,40,40],[61,72,49,40,42,87,115,156,126,100,88,74,60,60,47,40,40,40,40,40,40,40,52,42,53,40,40,40,40,40,40,40,40]]}]
+const photos6=[{"name":"View from the East Garden in Daejeon Hanbat Arboritum, Daejeon, Korea.jpg","author":"Pmlydon","license":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:View_from_the_East_Garden_in_Daejeon_Hanbat_Arboritum%2C_Daejeon%2C_Korea.jpg","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","place":"한밭수목원 동원","file":"field-0.jpg"},{"name":"National Science Museum 2019.jpg","author":"Trainholic","license":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:National_Science_Museum_2019.jpg","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","place":"국립중앙과학관","file":"field-1.jpg"},{"name":"Daejeon Expo Bridge 2020 1.jpg","author":"Aatu Dorochenko","license":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:Daejeon_Expo_Bridge_2020_1.jpg","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","place":"엑스포다리","file":"field-2.jpg"}]
+const capital6=false
+const L6=(ko,en,ja,zh)=>[ko,en,ja,zh][capital6?li:0]
+const cover6=n=>photos6[n]?.file||('scenery-'+n+'.webp')
+function terrain6(id,isDusk){
+ const rows=field6[id].values,h=rows.flat(),base=Math.min(...h),span=Math.max(...h)-base
+ const tint=night?[0x16283b,0x253651,0x4b5268]:isDusk?[0x513f4e,0x906e6c,0xc69680]:[0x30594c,0x588080,0x93afb2]
+ const at=(u,v)=>{
+   const x=Math.min(31.999,Math.max(0,16+u)),z=Math.min(31.999,Math.max(0,16+v)),i=x|0,j=z|0
+   const a=rows[j],b=rows[j+1],s=x-i,t=z-j
+   return (a[i]*(1-s)+a[i+1]*s)*(1-t)+(b[i]*(1-s)+b[i+1]*s)*t
+ }
+ const N=gl?120:76,M=gl?22:14
+ const land=grid3(N,M,(j,k)=>{
+   const a=j*2*Math.PI/N,s=Math.sin(a),c=-Math.cos(a),f=k/M,r=1+f*14.7
+   const u=s*r,v=c*r,e=at(u,v),dist=54+f*94
+   const rise=(e-base)*Math.min(.081,42/Math.max(1,span))
+   const high=rise+(e>1?2.4:0)
+   const shade=Math.max(.58,Math.min(1.23,.90+(at(u+.55,v)-at(u-.55,v)+at(u,v+.55)-at(u,v-.55))*.0019))
+   return [s*dist,-1.5+Math.min(1,f*7)*high,25+c*dist,tint[Math.min(2,Math.floor(f*3))],shade]
+ },true)
+ land.name='DEM · '+field6[id].name
+ land.userData.terrain6=id
+}
+let inspecting6=false,running6=false,last6=''
+function escape6(t){return String(t).replace(/[&<>"']/g,k=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[k]))}
+function fieldPanel6(course,playing=false){
+ if(inspecting6||running6)return
+ const el=document.createElement('dialog'),q=s=>el.querySelector(s),close=()=>el.close()
+ el.className='field6'
+ el.setAttribute('aria-label','Korea Walks · Field notes')
+ inspecting6=true
+ const route6=capital6?Math.floor(course/3):course
+ const photo=photos6[course]||photos6.find((p,j)=>p&&capital6&&Math.floor(j/3)===route6)
+ const terrain=field6[course]
+ const link=(src,txt)=>'<a target="_blank" rel="noopener noreferrer" href="'+escape6(src)+'">'+escape6(txt)+'</a>'
+ const credit=photo?'<img alt="'+escape6(photo.place)+'" src="./'+photo.file+'"><div class="source6">'+link(photo.url,photo.name)+' · '+escape6(photo.author)+' · '+link(photo.licenseUrl,photo.license)+' · Wikimedia Commons</div>':''
+ el.innerHTML='<div class="heading6"><div><small>KOREA WALKS  /  FIELD NOTES</small><h2>'+escape6(photo?.place||terrain.name)+'</h2></div><button id="close6" aria-label="'+L6('닫기','Close','閉じる','关闭')+'">×</button></div>'+credit+
+ '<div class="data6"><b>'+L6('지형','Relief','地形','地形')+' · '+escape6(terrain.name)+'</b><span>'+terrain.lat.toFixed(3)+'° N　'+terrain.lon.toFixed(3)+'° E</span></div>'+
+ '<div id="relief6"></div><p>'+L6('주변 8 km를 250 m 간격으로 근사한 입체 지형입니다. 높이와 거리는 게임에 맞춰 조절했습니다.','8 km of relief at 250 m intervals. Heights and distances are scaled for play.','周辺8 kmを250 m間隔で近似。高さと距離はゲーム用に調整しています。','周边 8 公里按 250 米间隔采样，高度和距离已调整。')+'</p>'+
+ '<div class="source6">Jonathan de Ferranti · '+link('https://viewfinderpanoramas.org/dem3.html','Viewfinder Panoramas')+' / '+link('https://github.com/jaanga/terrain-de3-96-127','Jaanga')+' · '+link('./credits.txt',L6('전체 출처','Credits','出典','来源'))+'</div>'+
+ (!playing?'<button id="run6">'+L6('이 기기에서 성능 측정 · 10초','Run 10 s test','端末テスト · 10秒','设备测试 · 10 秒')+'</button><p id="stats6">'+escape6(last6||L6('게임 기록은 바뀌지 않으며 결과는 전송하지 않습니다.','Results stay on this screen. Game progress is unchanged.','結果は送信されません。','结果不会上传。'))+'</p>':'')
+ el.onclose=()=>{inspecting6=false;el.remove();dirty=true}
+ document.body.appendChild(el)
+ q('#close6').onclick=close
+ if(!playing)q('#run6').onclick=()=>{close();requestAnimationFrame(()=>bench6(course))}
+ el.showModal()
+ const rows=terrain.values,high=Math.max(...rows.flat()),low=Math.min(...rows.flat())
+ const coord=(x,y)=>[160+(x-y)*4.76,12+(x+y)*1.22+40-(rows[y][x]-low)*40/Math.max(150,high-low)]
+ let svg='<svg viewBox="0 0 320 136" role="img" aria-label="8 km terrain">'
+ for(let y=0;y<32;y+=2)for(let x=0;x<32;x+=2){
+   const v=rows[y][x],l=Math.min(73,Math.max(25,38+(v-low)*26/Math.max(100,high-low)+(v-rows[y+2][x])*.06))
+   const color='hsl('+(v<2?193:158)+' 36% '+l+'%)'
+   svg+='<path fill="'+color+'" stroke="'+color+'" stroke-width=".65" d="M'+coord(x,y)+'L'+coord(x+2,y)+' '+coord(x+2,y+2)+' '+coord(x,y+2)+'Z"/>'
+ }
+ const [cx,cy]=coord(16,16)
+ q('#relief6').innerHTML=svg+'<path stroke="#e6ff98" stroke-width="1.7" d="M'+cx+' '+cy+'v-25"/><circle fill="#e6ff98" cx="'+cx+'" cy="'+(cy-25)+'" r="4"/></svg>'
+}
+function bench6(course){
+ if(running6)return
+ running6=true
+ const panel=document.createElement('div'),stamp=[],started=performance.now()
+ const oldView=capital6?first:firstView
+ const oldRoute=capital6?route:i
+ panel.className='meter6'
+ panel.innerHTML='<span>3D · 10 s</span><button aria-label="Stop">×</button>'
+ document.body.appendChild(panel)
+ if(capital6){clean();makeScene(course);sky.style.background='linear-gradient('+colors[route][0]+','+colors[route][1]+' 62%)';document.body.className='play'}
+ else scene(course)
+ mode='profile';ui.style.display='none';cv.style.visibility='visible'
+ const finish=cancel=>{
+   running6=false;ui.style.display='';panel.remove()
+   if(capital6){first=oldView;home(oldRoute)}else{firstView=oldView;menu(oldRoute)}
+   if(cancel||stamp.length<3)return
+   const times=stamp.slice(1).map((t,i)=>t-stamp[i]).sort((a,b)=>a-b)
+   const fps=(stamp.length-1)*1000/(stamp.at(-1)-stamp[0])
+   last6=(gl?'WebGL 2':'CPU')+' · '+cv.width+' × '+cv.height+' · '+fps.toFixed(1)+' FPS · P95 '+times[Math.floor(times.length*.95)].toFixed(1)+' ms'
+   if(fps<(gl?28:17)&&budget.mode===0){budget.tier=0;budget.cool=100;resize();last6+=L6(' · 해상도를 낮췄습니다',' · Resolution reduced',' · 解像度を調整',' · 已降低分辨率')}
+   fieldPanel6(course)
+ }
+ panel.querySelector('button').onclick=()=>finish(true)
+ function frame(t){
+   if(!running6)return
+   if(document.hidden){finish(true);return}
+   const s=(t-started)*.001
+   if(s>=10){finish(false);return}
+   if(s>=1)stamp.push(t)
+   panel.querySelector('span').textContent=(gl?'WebGL 2':'CPU')+' · '+Math.ceil(10-s)+' s'
+   if(capital6){first=s>=5;elapsed=s;step=s*6;walking=true;pz=end+span*(1-s*.087);px=0;camera();draw()}
+   else{firstView=s>=5;walkPhase=s*6;stepRate=1;render(s,false,false,0,55-s*3.76,true)}
+   requestAnimationFrame(frame)
+ }
+ requestAnimationFrame(frame)
+}
+
 import * as T from 'three'
 // One compressed package. Decode once, then keep the colour tiles shared across routes.
 // Index 0..15 = paving, deck, path, grass, granite, basalt, masonry, timber,
@@ -8,7 +105,7 @@ const mobileView=()=>Math.min(innerWidth,innerHeight)<780
 const surfaceBudgetKey='plomus.quality.v1'
 try{const n=Number(localStorage.getItem(surfaceBudgetKey));if(n===1||n===2){budget.mode=n;budget.tier=n===1?0:2}}catch{}
 function resolutionRatio(gpu,w,h){
- const cap=(gpu?[425000,885000,1730000]:[131000,245000,465000])[budget.tier]
+ const cap=(gpu?[355000,810000,1730000]:[125000,217000,465000])[budget.tier]
  return Math.min(gpu?Math.min(devicePixelRatio,[1,1.5,2][budget.tier]):1,Math.sqrt(cap/(w*h)))
 }
 // Resolution steps have separate downgrade and recovery windows to avoid oscillation.
@@ -17,7 +114,7 @@ function sampleBudget(now,ms){
  if(budget.mode||dt>260||dt<=0||document.hidden)return
  if(budget.cool>0){budget.cool--;return}
  budget.cost=budget.cost*.84+ms*.16
- const high=budget.cost>(gl?22:32)||dt>(gl?46:80),low=budget.cost<(gl?12:15)&&dt<(gl?29:64)
+ const high=budget.cost>(gl?20:26)||dt>(gl?43:74),low=budget.cost<(gl?12:15)&&dt<(gl?29:64)
  budget.slow=high?budget.slow+1:Math.max(0,budget.slow-1)
  budget.fast=low?budget.fast+1:0
  if((budget.slow>=7&&budget.tier>0)||(budget.fast>100&&budget.tier<2)){
@@ -37,7 +134,7 @@ function qualityControl(button,languageIndex=0){
  const paint=()=>{button.textContent=words[0]+' · '+words[1+budget.mode];button.setAttribute?.('aria-label',button.textContent)}
  button.onclick=()=>{
   budget.mode=(budget.mode+1)%3;budget.tier=[1,0,2][budget.mode]
-  budget.fast=budget.slow=budget.last=budget.cool=0
+  budget.cost=budget.fast=budget.slow=budget.last=budget.cool=0
   try{localStorage.setItem(surfaceBudgetKey,String(budget.mode))}catch{}
   resize();dirty=true;paint()
  }
@@ -194,7 +291,7 @@ function mergeAccessories(node){
 const cv=document.querySelector('canvas'),v=(...x)=>new T.Vector3(...x),cam=new T.PerspectiveCamera(51,1,.1,250)
 let gl,ctx,sc,night,dusk,player,coins,legs,arms,clock=0,seed,spin=[],base,acc,grad
 const pi=Math.PI,R=()=>((seed=seed*16807%2147483647)/2147483647),pick=a=>a[Math.floor(R()*a.length)]
-try{if(cv.getContext('webgl2',{alpha:true,antialias:true,preserveDrawingBuffer:true}))gl=new T.WebGLRenderer({canvas:cv,alpha:true,antialias:true,preserveDrawingBuffer:true})}catch{}
+try{if(cv.getContext('webgl2',{alpha:true,antialias:!(mobileView()&&typeof devicePixelRatio!=="undefined"&&devicePixelRatio>=2),preserveDrawingBuffer:true}))gl=new T.WebGLRenderer({canvas:cv,alpha:true,antialias:!(mobileView()&&typeof devicePixelRatio!=="undefined"&&devicePixelRatio>=2),preserveDrawingBuffer:true})}catch{}
 if(!gl)ctx=cv.getContext('2d')
 function resize(){
  const w=innerWidth,h=innerHeight;cam.aspect=w/h
